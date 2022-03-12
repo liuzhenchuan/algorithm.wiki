@@ -1,1 +1,0 @@
-[链表](https://github.com/liuzhenchuan/algorithm/wiki/%E9%93%BE%E8%A1%A8)
